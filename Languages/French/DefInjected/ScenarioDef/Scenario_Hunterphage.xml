@@ -15,9 +15,9 @@ Vous avez accepté ces conditions, rassemblé votre équipement et rejoint vos c
   <!-- EN: non-baby hunterphage -->
   <Hunterphage.scenario.parts.ConfigurePawnsXenotypes.xenotypeCounts.0.description>hunterphage hors stade bébé</Hunterphage.scenario.parts.ConfigurePawnsXenotypes.xenotypeCounts.0.description>
   <!-- EN: You and your companions have arrived in your destination, deprived of any civilization and dominated by mother nature.\n\nThis is where your independent life starts, but for how long will you and your people gonna survive? Only time will tell... -->
-  <Hunterphage.scenario.parts.GameStartDialog.text>Vous et vos compagnons avez atteint votre destination : une terre sauvage, loin de toute civilisation.
+  <Hunterphage.scenario.parts.GameStartDialog.text>Vous et vos compagnons avez atteint votre destination : une terre sauvage, loin de toute civilisation.
 
-Votre vie indépendante commence ici. Mais combien de temps survivrez-vous ? Seul l'avenir le dira…</Hunterphage.scenario.parts.GameStartDialog.text>
+Votre vie indépendante commence ici. Mais combien de temps survivrez-vous ? Seul l'avenir le dira…</Hunterphage.scenario.parts.GameStartDialog.text>
   <!-- EN: One hunterphage, a baseliner, and a highmate, trying to survive the rim. -->
   <Hunterphage.scenario.summary>Un hunterphage, un humain et un psycharmeur tentent de survivre dans la Bordure.</Hunterphage.scenario.summary>
 </LanguageData>

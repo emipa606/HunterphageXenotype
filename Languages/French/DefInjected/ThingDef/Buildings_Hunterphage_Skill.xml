@@ -7,10 +7,10 @@
   <!-- EN: An anti-personel land mine made of dark essence. Can disappear over time. -->
   <DarkLandMinez.description>Une mine antipersonnel façonnée dans l'essence sombre. Peut disparaître avec le temps.</DarkLandMinez.description>
   <!-- EN: ballista turret gun -->
-  <Gun_Ballista.label>canon de tourelle à baliste</Gun_Ballista.label>
+  <Gun_Ballista.label>baliste de tourelle</Gun_Ballista.label>
   <!-- EN: A simple automatic ballista made to be mounted on a turret. -->
   <Gun_Ballista.description>Une baliste automatique simple, conçue pour être montée sur une tourelle.</Gun_Ballista.description>
-  <Gun_Ballista.verbs.Verb_Shoot.label>canon de tourelle à baliste</Gun_Ballista.verbs.Verb_Shoot.label>
+  <Gun_Ballista.verbs.Verb_Shoot.label>baliste de tourelle</Gun_Ballista.verbs.Verb_Shoot.label>
   <!-- EN: blunderbuss turret gun -->
   <Gun_Dummy_Blunderbuss.label>tromblon de tourelle</Gun_Dummy_Blunderbuss.label>
   <!-- EN: A simple blunderbuss weapon made to be mounted on a turret. -->
@@ -19,9 +19,9 @@
   <!-- EN: Randy Random turret dummy -->
   <Turret_Randy.label>leurre de tourelle Randy Random</Turret_Randy.label>
   <!-- EN: A dummy of the most annoying storyteller in existence. Can disappear over time. -->
-  <Turret_Randy.description>Un leurre à l'effigie du conteur le plus agaçant qui soit. Peut disparaître avec le temps.</Turret_Randy.description>
+  <Turret_Randy.description>Un leurre à l'effigie du narrateur le plus agaçant qui soit. Peut disparaître avec le temps.</Turret_Randy.description>
   <!-- EN: self-powered ballista turret -->
-  <Turret_SelfPoweredBallistaTurret.label>tourelle de baliste autonome</Turret_SelfPoweredBallistaTurret.label>
+  <Turret_SelfPoweredBallistaTurret.label>tourelle à baliste autonome</Turret_SelfPoweredBallistaTurret.label>
   <!-- EN: An ancient ballista turret. Appears to be dwarven in nature and design. Can disappear over time. -->
-  <Turret_SelfPoweredBallistaTurret.description>Une ancienne tourelle de baliste. Elle semble être d'origine et de conception naines. Elle peut disparaître avec le temps.</Turret_SelfPoweredBallistaTurret.description>
+  <Turret_SelfPoweredBallistaTurret.description>Une ancienne tourelle à baliste. Elle semble être d'origine et de conception naines. Elle peut disparaître avec le temps.</Turret_SelfPoweredBallistaTurret.description>
 </LanguageData>

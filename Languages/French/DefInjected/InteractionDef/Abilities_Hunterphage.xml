@@ -14,6 +14,6 @@
     <li>r_logentry->[INITIATOR_nameDef] a proposé à [RECIPIENT_nameDef] de partager une bière bien fraîche.</li>
     <li>r_logentry->[INITIATOR_nameDef] a complimenté [RECIPIENT_nameDef] sur son charme.</li>
     <li>r_logentry->[INITIATOR_nameDef] a invité [RECIPIENT_nameDef] à dîner.</li>
-    <li>r_logentry->Tu ne serais pas une dose de flake, [RECIPIENT_nameDef] ? Parce que je suis accro à toi.</li>
+    <li>r_logentry->Tu ne serais pas une dose de flake, [RECIPIENT_nameDef] ? Parce que je suis accro à toi.</li>
   </Socialize.logRulesInitiator.rulesStrings>
 </LanguageData>
