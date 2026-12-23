@@ -15,10 +15,10 @@
   <!-- EN: A frontier wall with elongated holes to shoot at. Capable of holding a roof -->
   <FrontierWallEmbrasure.description>Un mur de frontière muni de meurtrières allongées permettant de tirer. Peut supporter un toit.</FrontierWallEmbrasure.description>
   <!-- EN: manned ballista turret -->
-  <Gun_BallistaTurretz.label>tourelle de baliste avec servant</Gun_BallistaTurretz.label>
+  <Gun_BallistaTurretz.label>tourelle à baliste avec servant</Gun_BallistaTurretz.label>
   <!-- EN: A mannable ballista made to be mounted on a turret. -->
   <Gun_BallistaTurretz.description>Une baliste conçue pour être montée sur une tourelle avec servant.</Gun_BallistaTurretz.description>
-  <Gun_BallistaTurretz.verbs.Verb_Shoot.label>tourelle de baliste avec servant</Gun_BallistaTurretz.verbs.Verb_Shoot.label>
+  <Gun_BallistaTurretz.verbs.Verb_Shoot.label>tourelle à baliste avec servant</Gun_BallistaTurretz.verbs.Verb_Shoot.label>
   <!-- EN: manned cannon turret -->
   <Gun_Cannonz.label>tourelle à canon avec servant</Gun_Cannonz.label>
   <!-- EN: A mannable cannon made to be mounted on a turret. -->
@@ -34,7 +34,7 @@
   <!-- EN: An explosive proximity mine which triggers a frag explosion when stepped by an enemy. -->
   <Trap_ExplosiveMine.description>Une mine de proximité explosive qui déclenche une explosion à fragmentation lorsqu'un ennemi marche dessus.</Trap_ExplosiveMine.description>
   <!-- EN: ballista turret "mannable" -->
-  <Turret_Mannable_Ballista.label>tourelle de baliste avec servant</Turret_Mannable_Ballista.label>
+  <Turret_Mannable_Ballista.label>tourelle à baliste avec servant</Turret_Mannable_Ballista.label>
   <!-- EN: A stationary ballista bolt launcher mounted in a quad-pod, capable of firing ten bolts at high speeds that penetrates armor. -->
   <Turret_Mannable_Ballista.description>Une baliste fixe montée sur un quadripode, capable de tirer à grande vitesse dix carreaux qui transpercent les armures.</Turret_Mannable_Ballista.description>
   <!-- EN: Shots remaining -->
@@ -42,21 +42,21 @@
   <!-- EN: Shots until bolt replenishment -->
   <Turret_Mannable_Ballista.comps.CompRefuelable.fuelLabel>Tirs avant le réapprovisionnement en carreaux</Turret_Mannable_Ballista.comps.CompRefuelable.fuelLabel>
   <!-- EN: Cannot shoot: Needs new bolts -->
-  <Turret_Mannable_Ballista.comps.CompRefuelable.outOfFuelMessage>Impossible de tirer : nouveaux carreaux requis</Turret_Mannable_Ballista.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_Mannable_Ballista.comps.CompRefuelable.outOfFuelMessage>Impossible de tirer : nouveaux carreaux requis</Turret_Mannable_Ballista.comps.CompRefuelable.outOfFuelMessage>
   <!-- EN: cannon turret "mannable" -->
   <Turret_Mannable_Cannon.label>tourelle à canon avec servant</Turret_Mannable_Cannon.label>
   <!-- EN: A stationary cannon mounted in a mechanical cannon emplacement. Built specifically for long-ranged bombardment, this cannon can unleash hell through groups of enemies through using some of the deadliest cannon shells ever produced from the hunters workshop. -->
-  <Turret_Mannable_Cannon.description>Un canon fixe monté sur un affût mécanique. Spécialement conçu pour les bombardements à longue portée, il peut déchaîner un déluge d'obus parmi les groupes d'ennemis grâce aux munitions meurtrières produites à l'établi des chasseurs.</Turret_Mannable_Cannon.description>
+  <Turret_Mannable_Cannon.description>Un canon fixe monté sur un affût mécanique. Spécialement conçu pour les bombardements à longue portée, il peut déchaîner un déluge d'obus parmi les groupes d'ennemis grâce aux munitions meurtrières produites par l'atelier des chasseurs.</Turret_Mannable_Cannon.description>
   <Turret_Mannable_Cannon.comps.CompRefuelable.fuelGizmoLabel>Tirs restants</Turret_Mannable_Cannon.comps.CompRefuelable.fuelGizmoLabel>
   <!-- EN: Shots until reload -->
   <Turret_Mannable_Cannon.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le rechargement</Turret_Mannable_Cannon.comps.CompRefuelable.fuelLabel>
   <!-- EN: Cannot shoot: Out of ammo -->
-  <Turret_Mannable_Cannon.comps.CompRefuelable.outOfFuelMessage>Impossible de tirer : plus de munitions</Turret_Mannable_Cannon.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_Mannable_Cannon.comps.CompRefuelable.outOfFuelMessage>Impossible de tirer : plus de munitions</Turret_Mannable_Cannon.comps.CompRefuelable.outOfFuelMessage>
   <!-- EN: gatling turret "mannable" -->
   <Turret_Mannable_Gatling.label>tourelle Gatling avec servant</Turret_Mannable_Gatling.label>
   <!-- EN: A stationary gatling gun mounted in a quad-pod. It can fire deadly rounds of bullets at great distance. -->
   <Turret_Mannable_Gatling.description>Une mitrailleuse Gatling fixe montée sur un quadripode. Elle peut tirer des salves meurtrières à grande distance.</Turret_Mannable_Gatling.description>
   <Turret_Mannable_Gatling.comps.CompRefuelable.fuelGizmoLabel>Tirs restants</Turret_Mannable_Gatling.comps.CompRefuelable.fuelGizmoLabel>
   <Turret_Mannable_Gatling.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le rechargement</Turret_Mannable_Gatling.comps.CompRefuelable.fuelLabel>
-  <Turret_Mannable_Gatling.comps.CompRefuelable.outOfFuelMessage>Impossible de tirer : plus de munitions</Turret_Mannable_Gatling.comps.CompRefuelable.outOfFuelMessage>
+  <Turret_Mannable_Gatling.comps.CompRefuelable.outOfFuelMessage>Impossible de tirer : plus de munitions</Turret_Mannable_Gatling.comps.CompRefuelable.outOfFuelMessage>
 </LanguageData>

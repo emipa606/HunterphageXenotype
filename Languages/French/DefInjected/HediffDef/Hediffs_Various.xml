@@ -13,12 +13,18 @@
   <!-- EN: armor bane scar -->
   <ArmorBaneDamage.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice du fléau des armures</ArmorBaneDamage.comps.HediffComp_GetsPermanent.permanentLabel>
   <!-- EN: Corroded off -->
-  <ArmorBaneDamage.injuryProps.destroyedLabel>Corrodé</ArmorBaneDamage.injuryProps.destroyedLabel>
+  <ArmorBaneDamage.injuryProps.destroyedLabel>Corrodé(e)</ArmorBaneDamage.injuryProps.destroyedLabel>
   <!-- EN: Corroded away -->
-  <ArmorBaneDamage.injuryProps.destroyedOutLabel>Corrodé</ArmorBaneDamage.injuryProps.destroyedOutLabel>
+  <ArmorBaneDamage.injuryProps.destroyedOutLabel>Corrodé(e)</ArmorBaneDamage.injuryProps.destroyedOutLabel>
   <ArmorBaneDamage.labelNoun>fléau des armures</ArmorBaneDamage.labelNoun>
   <!-- EN: {0} in the {1} -->
-  <ArmorBaneDamage.labelNounPretty>{0} : {1}</ArmorBaneDamage.labelNounPretty>
+  <ArmorBaneDamage.labelNounPretty>{0} - {1}</ArmorBaneDamage.labelNounPretty>
+  <!-- EN: bandaged -->
+  <ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWell>bandé</ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: tended -->
+  <ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWellInner>soigné</ArmorBaneDamage.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: tended -->
+  <ArmorBaneDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</ArmorBaneDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>
   <!-- EN: blade heart -->
   <BladeHeartDicipline.label>cœur de lame</BladeHeartDicipline.label>
   <!-- EN: A powerful condition that allows a carrier to inflict aura damage, while having the chance to inflict armor bane when hitting the armor. -->
@@ -30,9 +36,9 @@
   <!-- EN: A vile energy that can take hold of any sentient beings, be it humanoids or machines, where it can slowly weaken them and slowly inflict damage over time. All of this was possible by allowing the corrupted chi to rampage violently inside the target without regards of their well being. -->
   <ChiCorruption.description>Une énergie pervertie capable d'infecter aussi bien les êtres conscients que les machines. Le chi corrompu se déchaîne dans sa cible, l'affaiblit progressivement et lui inflige des blessures de plus en plus graves.</ChiCorruption.description>
   <!-- EN: minor -->
-  <ChiCorruption.stages.minor.label>léger</ChiCorruption.stages.minor.label>
+  <ChiCorruption.stages.minor.label>légère</ChiCorruption.stages.minor.label>
   <!-- EN: moderate -->
-  <ChiCorruption.stages.moderate.label>modéré</ChiCorruption.stages.moderate.label>
+  <ChiCorruption.stages.moderate.label>modérée</ChiCorruption.stages.moderate.label>
   <!-- EN: major -->
   <ChiCorruption.stages.major.label>grave</ChiCorruption.stages.major.label>
   <!-- EN: serious -->
@@ -51,9 +57,15 @@
   <!-- EN: acid scar -->
   <CorrosiveDamage.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice d'acide</CorrosiveDamage.comps.HediffComp_GetsPermanent.permanentLabel>
   <!-- EN: Lost to corrosive acid -->
-  <CorrosiveDamage.injuryProps.destroyedLabel>Détruit par un acide corrosif</CorrosiveDamage.injuryProps.destroyedLabel>
-  <CorrosiveDamage.injuryProps.destroyedOutLabel>Détruit par un acide corrosif</CorrosiveDamage.injuryProps.destroyedOutLabel>
-  <CorrosiveDamage.labelNounPretty>{0} : {1}</CorrosiveDamage.labelNounPretty>
+  <CorrosiveDamage.injuryProps.destroyedLabel>Détruit(e) par un acide corrosif</CorrosiveDamage.injuryProps.destroyedLabel>
+  <CorrosiveDamage.injuryProps.destroyedOutLabel>Détruit(e) par un acide corrosif</CorrosiveDamage.injuryProps.destroyedOutLabel>
+  <CorrosiveDamage.labelNounPretty>{0} - {1}</CorrosiveDamage.labelNounPretty>
+  <!-- EN: bandaged -->
+  <CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWell>bandés</CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: tended -->
+  <CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWellInner>soignés</CorrosiveDamage.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: tended -->
+  <CorrosiveDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>soignés</CorrosiveDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>
   <!-- EN: corrupt chi -->
   <CorruptChi.label>chi corrompu</CorruptChi.label>
   <!-- EN: A severe injury caused by corrupted chi. -->
@@ -61,9 +73,15 @@
   <!-- EN: corrupt chi scar -->
   <CorruptChi.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de chi corrompu</CorruptChi.comps.HediffComp_GetsPermanent.permanentLabel>
   <!-- EN: Lost to rampaging chi -->
-  <CorruptChi.injuryProps.destroyedLabel>Détruit par le chi déchaîné</CorruptChi.injuryProps.destroyedLabel>
-  <CorruptChi.injuryProps.destroyedOutLabel>Détruit par le chi déchaîné</CorruptChi.injuryProps.destroyedOutLabel>
-  <CorruptChi.labelNounPretty>{0} : {1}</CorruptChi.labelNounPretty>
+  <CorruptChi.injuryProps.destroyedLabel>Détruit(e) par le chi déchaîné</CorruptChi.injuryProps.destroyedLabel>
+  <CorruptChi.injuryProps.destroyedOutLabel>Détruit(e) par le chi déchaîné</CorruptChi.injuryProps.destroyedOutLabel>
+  <CorruptChi.labelNounPretty>{0} - {1}</CorruptChi.labelNounPretty>
+  <!-- EN: bandaged -->
+  <CorruptChi.comps.HediffComp_TendDuration.labelTendedWell>bandé</CorruptChi.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: tended -->
+  <CorruptChi.comps.HediffComp_TendDuration.labelTendedWellInner>soigné</CorruptChi.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: tended -->
+  <CorruptChi.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</CorruptChi.comps.HediffComp_TendDuration.labelSolidTendedWell>
   <!-- EN: Crow Feathered Hood -->
   <CrowFeatheredHood.label>capuche à plumes de corbeau</CrowFeatheredHood.label>
   <!-- EN: Some effects after wearing a crow feathered hood. -->
@@ -79,12 +97,18 @@
   <!-- EN: severe burn scar -->
   <FireArmorBane.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de brûlure grave</FireArmorBane.comps.HediffComp_GetsPermanent.permanentLabel>
   <!-- EN: Burned off -->
-  <FireArmorBane.injuryProps.destroyedLabel>Brûlé</FireArmorBane.injuryProps.destroyedLabel>
+  <FireArmorBane.injuryProps.destroyedLabel>Brûlé(e)</FireArmorBane.injuryProps.destroyedLabel>
   <!-- EN: Burned away -->
-  <FireArmorBane.injuryProps.destroyedOutLabel>Réduit en cendres</FireArmorBane.injuryProps.destroyedOutLabel>
+  <FireArmorBane.injuryProps.destroyedOutLabel>Réduit(e) en cendres</FireArmorBane.injuryProps.destroyedOutLabel>
   <!-- EN: heat armor bane -->
   <FireArmorBane.labelNoun>fléau thermique</FireArmorBane.labelNoun>
-  <FireArmorBane.labelNounPretty>{0} : {1}</FireArmorBane.labelNounPretty>
+  <FireArmorBane.labelNounPretty>{0} - {1}</FireArmorBane.labelNounPretty>
+  <!-- EN: bandaged -->
+  <FireArmorBane.comps.HediffComp_TendDuration.labelTendedWell>bandée</FireArmorBane.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: tended -->
+  <FireArmorBane.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</FireArmorBane.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: tended -->
+  <FireArmorBane.comps.HediffComp_TendDuration.labelSolidTendedWell>soignée</FireArmorBane.comps.HediffComp_TendDuration.labelSolidTendedWell>
   <!-- EN: hyper-regenerative -->
   <HyperRegenerative.label>hyper-régénératif</HyperRegenerative.label>
   <!-- EN: An innate ability that regenerates wounds incredibly fast. -->
@@ -104,9 +128,9 @@
   <!-- EN: death impact -->
   <PhantomOfDeath.comps.HediffComp_VerbGiver.tools.death_impact.label>impact de la mort</PhantomOfDeath.comps.HediffComp_VerbGiver.tools.death_impact.label>
   <!-- EN: Rogue Hood -->
-  <RogueHood.label>capuche de brigand</RogueHood.label>
+  <RogueHood.label>capuche de voleur</RogueHood.label>
   <!-- EN: Some effects after wearing a rogue hood. -->
-  <RogueHood.description>La capuche de brigand augmente légèrement la conscience.</RogueHood.description>
+  <RogueHood.description>La capuche de voleur augmente légèrement la conscience.</RogueHood.description>
   <!-- EN: shadow walker cloak -->
   <ShadowCloakz.label>cape du marcheur de l'ombre</ShadowCloakz.label>
   <!-- EN: A technique that renders the user invisible, all while boosting melee damage significantly. -->
@@ -146,9 +170,15 @@
   <!-- EN: withered scar -->
   <WitheringDamage.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice flétrie</WitheringDamage.comps.HediffComp_GetsPermanent.permanentLabel>
   <!-- EN: Withered off -->
-  <WitheringDamage.injuryProps.destroyedLabel>Flétri</WitheringDamage.injuryProps.destroyedLabel>
+  <WitheringDamage.injuryProps.destroyedLabel>Flétri(e)</WitheringDamage.injuryProps.destroyedLabel>
   <!-- EN: Withered away -->
-  <WitheringDamage.injuryProps.destroyedOutLabel>Dépéri</WitheringDamage.injuryProps.destroyedOutLabel>
+  <WitheringDamage.injuryProps.destroyedOutLabel>Dépéri(e)</WitheringDamage.injuryProps.destroyedOutLabel>
   <WitheringDamage.labelNoun>flétrissement</WitheringDamage.labelNoun>
-  <WitheringDamage.labelNounPretty>{0} : {1}</WitheringDamage.labelNounPretty>
+  <WitheringDamage.labelNounPretty>{0} - {1}</WitheringDamage.labelNounPretty>
+  <!-- EN: bandaged -->
+  <WitheringDamage.comps.HediffComp_TendDuration.labelTendedWell>bandé</WitheringDamage.comps.HediffComp_TendDuration.labelTendedWell>
+  <!-- EN: tended -->
+  <WitheringDamage.comps.HediffComp_TendDuration.labelTendedWellInner>soigné</WitheringDamage.comps.HediffComp_TendDuration.labelTendedWellInner>
+  <!-- EN: tended -->
+  <WitheringDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>soigné</WitheringDamage.comps.HediffComp_TendDuration.labelSolidTendedWell>
 </LanguageData>

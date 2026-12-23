@@ -23,7 +23,7 @@ Sans doses régulières, des symptômes de sevrage apparaissent. Une abstinence 
   <!-- EN: large -->
   <SteelElixirTolerance.stages.large.label>forte</SteelElixirTolerance.stages.large.label>
   <!-- EN: massive -->
-  <SteelElixirTolerance.stages.massive.label>massive</SteelElixirTolerance.stages.massive.label>
+  <SteelElixirTolerance.stages.massive.label>très forte</SteelElixirTolerance.stages.massive.label>
   <!-- EN: tobacco addiction -->
   <TobaccoAddiction.label>dépendance au tabac</TobaccoAddiction.label>
   <!-- EN: Addiction to tobacco. -->
@@ -54,5 +54,5 @@ Sans doses régulières, des symptômes de sevrage apparaissent. Une abstinence 
   <TrollsBloodElixirTolerance.description>Une tolérance acquise à l'élixir de sang de troll. Plus cette tolérance est importante, plus il faut d'élixir de sang de troll pour obtenir le même effet.</TrollsBloodElixirTolerance.description>
   <TrollsBloodElixirTolerance.stages.small.label>faible</TrollsBloodElixirTolerance.stages.small.label>
   <TrollsBloodElixirTolerance.stages.large.label>forte</TrollsBloodElixirTolerance.stages.large.label>
-  <TrollsBloodElixirTolerance.stages.massive.label>massive</TrollsBloodElixirTolerance.stages.massive.label>
+  <TrollsBloodElixirTolerance.stages.massive.label>très forte</TrollsBloodElixirTolerance.stages.massive.label>
 </LanguageData>

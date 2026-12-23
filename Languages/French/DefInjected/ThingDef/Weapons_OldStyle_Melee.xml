@@ -41,20 +41,20 @@
   <!-- EN: katana -->
   <MeleeWeapon_Hunterphage_Katana.label>katana</MeleeWeapon_Hunterphage_Katana.label>
   <!-- EN: An ancient weapon originated in a country long forgoten called "Japan", and it persisted until the production methods were fallen in the hands of the hunterphages. Widely used for it's superb cutting ability and ease of use. -->
-  <MeleeWeapon_Hunterphage_Katana.description>Une arme ancienne originaire d'un pays depuis longtemps oublié appelé « Japon ». Elle a traversé les âges jusqu'à ce que ses méthodes de fabrication tombent entre les mains des hunterphages, qui l'emploient largement pour son tranchant remarquable et sa facilité de maniement.</MeleeWeapon_Hunterphage_Katana.description>
+  <MeleeWeapon_Hunterphage_Katana.description>Une arme ancienne originaire d'un pays depuis longtemps oublié appelé « Japon ». Elle a traversé les âges jusqu'à ce que ses méthodes de fabrication tombent entre les mains des hunterphages, qui l'emploient largement pour son tranchant remarquable et sa facilité de maniement.</MeleeWeapon_Hunterphage_Katana.description>
   <MeleeWeapon_Hunterphage_Katana.tools.handle.label>manche</MeleeWeapon_Hunterphage_Katana.tools.handle.label>
   <MeleeWeapon_Hunterphage_Katana.tools.point.label>pointe</MeleeWeapon_Hunterphage_Katana.tools.point.label>
   <MeleeWeapon_Hunterphage_Katana.tools.edge.label>tranchant</MeleeWeapon_Hunterphage_Katana.tools.edge.label>
   <!-- EN: ripper saber -->
-  <MeleeWeapon_Hunterphage_RipperSaber.label>sabre-déchireur</MeleeWeapon_Hunterphage_RipperSaber.label>
+  <MeleeWeapon_Hunterphage_RipperSaber.label>sabre Ripper</MeleeWeapon_Hunterphage_RipperSaber.label>
   <!-- EN: A one-handed saber with a modified ripper chainsaw. -->
-  <MeleeWeapon_Hunterphage_RipperSaber.description>Un sabre à une main équipé d'une tronçonneuse « ripper » modifiée.</MeleeWeapon_Hunterphage_RipperSaber.description>
+  <MeleeWeapon_Hunterphage_RipperSaber.description>Un sabre à une main équipé d'une tronçonneuse Ripper modifiée.</MeleeWeapon_Hunterphage_RipperSaber.description>
   <MeleeWeapon_Hunterphage_RipperSaber.tools.handle.label>manche</MeleeWeapon_Hunterphage_RipperSaber.tools.handle.label>
   <MeleeWeapon_Hunterphage_RipperSaber.tools.saw_blades.label>lames de scie</MeleeWeapon_Hunterphage_RipperSaber.tools.saw_blades.label>
   <!-- EN: ripper saw blade -->
-  <MeleeWeapon_Hunterphage_RipperSawBlade.label>lame de scie « ripper »</MeleeWeapon_Hunterphage_RipperSawBlade.label>
+  <MeleeWeapon_Hunterphage_RipperSawBlade.label>lame de scie Ripper</MeleeWeapon_Hunterphage_RipperSawBlade.label>
   <!-- EN: A two-handed saw blade with a giant circular saw. The pizza cutter "circular saw" is so heavy that it takes some effort to swing it, but with the saw revving-up and the power of centrifugal force, the ripper saw blade can deal heavy amounts of damage in a single swing. -->
-  <MeleeWeapon_Hunterphage_RipperSawBlade.description>Une lame de scie à deux mains équipée d'une scie circulaire géante. Cette « scie circulaire » de type coupe-pizza est si lourde qu'il faut déployer un certain effort pour la manier, mais grâce à la vitesse de rotation de la scie et à la force centrifuge, la lame de scie « Ripper » peut infliger d'énormes dégâts en un seul coup.</MeleeWeapon_Hunterphage_RipperSawBlade.description>
+  <MeleeWeapon_Hunterphage_RipperSawBlade.description>Une lame de scie à deux mains équipée d'une scie circulaire géante. Cette « scie circulaire » de type coupe-pizza est si lourde qu'il faut déployer un certain effort pour la manier, mais grâce à la vitesse de rotation de la scie et à la force centrifuge, la lame de scie Ripper peut infliger d'énormes dégâts en un seul coup.</MeleeWeapon_Hunterphage_RipperSawBlade.description>
   <MeleeWeapon_Hunterphage_RipperSawBlade.tools.handle.label>manche</MeleeWeapon_Hunterphage_RipperSawBlade.tools.handle.label>
   <MeleeWeapon_Hunterphage_RipperSawBlade.tools.saw_blades.label>lames de scie</MeleeWeapon_Hunterphage_RipperSawBlade.tools.saw_blades.label>
   <!-- EN: pizza cutter -->
@@ -62,7 +62,7 @@
   <!-- EN: ripper sword -->
   <MeleeWeapon_Hunterphage_RipperSword.label>épée Ripper</MeleeWeapon_Hunterphage_RipperSword.label>
   <!-- EN: A one-handed sword with a modified vibrating ripper saw blades. -->
-  <MeleeWeapon_Hunterphage_RipperSword.description>Une épée à une main équipée de lames de scie vibrantes modifiées.</MeleeWeapon_Hunterphage_RipperSword.description>
+  <MeleeWeapon_Hunterphage_RipperSword.description>Une épée à une main équipée de lames de scie Ripper vibrantes modifiées.</MeleeWeapon_Hunterphage_RipperSword.description>
   <MeleeWeapon_Hunterphage_RipperSword.tools.handle.label>manche</MeleeWeapon_Hunterphage_RipperSword.tools.handle.label>
   <MeleeWeapon_Hunterphage_RipperSword.tools.saw_blades.label>lames de scie</MeleeWeapon_Hunterphage_RipperSword.tools.saw_blades.label>
   <!-- EN: shadow bane -->
@@ -97,7 +97,7 @@
   <!-- EN: zweihander -->
   <MeleeWeapon_Hunterphage_Zweihander.label>zweihander</MeleeWeapon_Hunterphage_Zweihander.label>
   <!-- EN: A two-handed greatsword that originated in "Germany", according to ancient records. Once used by the Germanic mercenaries "Landsknechte", now used by experienced hunterphages for slicing scythers in half. -->
-  <MeleeWeapon_Hunterphage_Zweihander.description>Une grande épée à deux mains originaire d'« Allemagne », selon d'anciens documents. Autrefois utilisée par les mercenaires germaniques appelés « Landsknechte », elle sert désormais aux hunterphages expérimentés à trancher les faucheurs en deux.</MeleeWeapon_Hunterphage_Zweihander.description>
+  <MeleeWeapon_Hunterphage_Zweihander.description>Une grande épée à deux mains originaire d'« Allemagne », selon d'anciens documents. Autrefois utilisée par les mercenaires germaniques appelés « Landsknechte », elle sert désormais aux hunterphages expérimentés à trancher les faucheurs en deux.</MeleeWeapon_Hunterphage_Zweihander.description>
   <MeleeWeapon_Hunterphage_Zweihander.tools.handle.label>manche</MeleeWeapon_Hunterphage_Zweihander.tools.handle.label>
   <MeleeWeapon_Hunterphage_Zweihander.tools.point.label>pointe</MeleeWeapon_Hunterphage_Zweihander.tools.point.label>
   <MeleeWeapon_Hunterphage_Zweihander.tools.edge.label>tranchant</MeleeWeapon_Hunterphage_Zweihander.tools.edge.label>
